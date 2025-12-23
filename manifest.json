@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Floatube",
+  "version": "1.0.0",
+  "description": "Force-enable Picture-in-Picture mode on YouTube videos.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "Floatube: Toggle Picture-in-Picture"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "minimum_chrome_version": "88",
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}

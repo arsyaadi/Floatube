@@ -1,0 +1,25 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4A00E0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8E2DE2;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="4" dy="8" stdDeviation="6" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="512" height="512" rx="100" fill="url(#bgGrad)" />
+  
+  <!-- Main Screen Placeholder -->
+  <rect x="100" y="120" width="312" height="200" rx="20" fill="rgba(255,255,255,0.2)" />
+  
+  <!-- Floating PiP Screen -->
+  <rect x="240" y="240" width="172" height="110" rx="15" fill="#FFFFFF" filter="url(#shadow)" />
+  
+  <!-- Play Button Symbol inside PiP -->
+  <path d="M310 270 L345 295 L310 320 Z" fill="#8E2DE2" />
+  
+  <!-- "F" Monogram or Simple Play in Back? Let's stick to the visual PiP representation above -->
+</svg>
